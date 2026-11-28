@@ -1,16 +1,28 @@
-## Hi there 👋
 
-<!--
-**mengkaiyu34-wq/mengkaiyu34-wq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there, I'm YY-KK 👋
 
-Here are some ideas to get you started:
+## 👨‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Computer Science Student
+- 🌱 Currently learning Computer Systems and Software Development
+- 🚀 Interested in building useful software
+- 📚 Learning something new every day
+
+## 📖 Currently Learning
+
+- Data Structures and Algorithms
+- Computer Networks
+- Operating Systems
+- Database Systems
+- Python Programming
+
+## 🎯 My Goals
+
+- [ ] Master Git and GitHub
+- [ ] Build my first independent project
+- [ ] Contribute to open-source projects
+- [ ] Build my personal website
+
+---
+
+**Keep Learning, Keep Building.**
