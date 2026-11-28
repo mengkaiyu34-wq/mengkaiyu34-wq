@@ -27,6 +27,13 @@
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
 
 
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mengkaiyu34-wq&show_icons=true&theme=tokyonight&hide_rank=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mengkaiyu34-wq&layout=compact&theme=radical)
+
+
 
 ## 🎯 My Goals
 
