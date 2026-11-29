@@ -46,6 +46,7 @@
 
 ## 🎯 My Goals
 
+- [x] Set up Git and SSH authentication
 - [ ] Master Git and GitHub
 - [ ] Build my first independent project
 - [ ] Contribute to open-source projects
