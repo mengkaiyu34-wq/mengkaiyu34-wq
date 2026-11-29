@@ -34,6 +34,15 @@
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mengkaiyu34-wq&layout=compact&theme=radical)
 
 
+## 🐍 Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mengkaiyu34-wq/mengkaiyu34-wq/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mengkaiyu34-wq/mengkaiyu34-wq/output/snake.svg">
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/mengkaiyu34-wq/mengkaiyu34-wq/output/snake.svg">
+</picture>
+
+
 
 ## 🎯 My Goals
 
