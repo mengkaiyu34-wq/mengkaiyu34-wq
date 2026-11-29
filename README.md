@@ -46,6 +46,7 @@
 
 ## 🎯 My Goals
 
+- [x] Complete my first local Git commit and push
 - [x] Set up Git and SSH authentication
 - [ ] Master Git and GitHub
 - [ ] Build my first independent project
